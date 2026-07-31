@@ -1,0 +1,44 @@
+import React from "react";
+import CtaButton from "../components/ctaButton";
+
+import ImgDireitos from "../arts/img1.jpg";
+
+import { motion } from "framer-motion";
+
+const direitos = () => {
+  return (
+    <section id="explicacoes">
+      <div className="flex flex-col px-6 md:flex-row md:px-26 gap-18 justify-between items-center">
+        <div>
+          <img
+            src={ImgDireitos}
+            alt="Imagem direitos"
+            className="md:w-md"
+          ></img>
+        </div>
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ delay: 1, duration: 0.6 }}
+          className="md:w-[50%]"
+        >
+          <h2 className="text-4xl md:text-5xl font-bold">
+            Nem todo trabalhador sabe quando seus direitos estão sendo
+            desrespeitados
+          </h2>
+          <p className="mt-5 text-xl md:text-lg">
+            Muitos trabalhadores deixam de buscar orientação porque acreditam
+            que "não têm direito" ou porque têm receio de entrar com uma ação.
+          </p>
+          <p className="mt-5 text-xl md:text-lg">
+            Uma simples análise jurídica pode mostrar se houve descumprimento da
+            legislação trabalhista.
+          </p>
+          <CtaButton Text="Solicitar atendimento jurídico" />
+        </motion.div>
+      </div>
+    </section>
+  );
+};
+
+export default direitos;

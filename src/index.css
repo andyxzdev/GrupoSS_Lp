@@ -1,1 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap");
+
 @import "tailwindcss";
+
+@layer base {
+  :root {
+    font-family:
+      "Inter",
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background: #f8f4eb;
+    color: #0f172a;
+  }
+
+  html {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  h1,
+  h2,
+  h3,
+  a {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+
+  h4 {
+    color: #f57c00;
+    font-weight: 600;
+  }
+  p {
+    color: #000000;
+  }
+}
