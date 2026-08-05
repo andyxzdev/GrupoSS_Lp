@@ -26,7 +26,7 @@ const direitos = () => {
           transition={{ delay: 0.5, duration: 0.6 }}
           className="md:w-[50%]"
         >
-          <h1 className="text-4xl md:text-5xl font-bold leading-tight">
+          <h1 className="text-[2.1rem] md:text-5xl font-bold leading-tight">
             Nem todo trabalhador sabe quando seus direitos estão sendo
             desrespeitados
           </h1>
