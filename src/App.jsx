@@ -1,6 +1,6 @@
 import "./index.css";
 
-import Header from "./assets/layout/header.jsx";
+import Header from "./assets/layout/Header.jsx";
 import Hero from "./assets/layout/hero.jsx";
 import Situacoes from "./assets/layout/situacoes.jsx";
 import Situacoes2 from "./assets/layout/situacoes2.jsx";
