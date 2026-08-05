@@ -1,5 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap");
-
 @import "tailwindcss";
 
 @layer base {
@@ -13,11 +11,6 @@
       sans-serif;
   }
 
-  body {
-    margin: 0;
-    color: #0f172a;
-  }
-
   html {
     overflow-x: hidden;
     scroll-behavior: smooth;
@@ -27,12 +20,18 @@
     box-sizing: border-box;
   }
 
+  body {
+    margin: 0;
+    color: #0f172a;
+  }
+
   h1,
   h2,
   h3,
   a {
     font-family: "Cormorant Garamond", Georgia, serif;
   }
+
   p {
     color: #000000;
   }

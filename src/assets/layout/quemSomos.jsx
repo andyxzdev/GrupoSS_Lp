@@ -1,5 +1,5 @@
 import React from "react";
-import ImgQuemSomos from "../arts/img2.jpg";
+import ImgQuemSomos from "../arts/img2.webp";
 
 // import CtaButton from "../components/ctaButton";
 
@@ -42,7 +42,9 @@ const quemSomos = () => {
         <div>
           <img
             src={ImgQuemSomos}
-            alt="Imagem direitos"
+            alt="Equipe do Grupo SS Consultoria Jurídica"
+            loading="lazy"
+            decoding="async"
             className="w-4xl md:w-6xl mt-20"
           ></img>
         </div>

@@ -1,7 +1,7 @@
 import React from "react";
 import CtaButton from "../components/ctaButton";
 
-import ImgDireitos from "../arts/img1.jpg";
+import ImgDireitos from "../arts/img1.webp";
 
 import { motion } from "framer-motion";
 
@@ -13,8 +13,12 @@ const direitos = () => {
           <img
             src={ImgDireitos}
             alt="Imagem direitos"
+            width={400} //Informam a proporção da imagem ao navegador.
+            height={500}
+            loading="lazy" //Reduz o tempo de carregamento inicial
+            decoding="async" // Permite que o navegador decodifique a imagem em segundo plano.
             className="md:w-md"
-          ></img>
+          />
         </div>
         <motion.div
           initial={{ opacity: 0, y: 40 }}

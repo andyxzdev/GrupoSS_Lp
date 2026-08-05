@@ -1,5 +1,5 @@
-import bannerDesktop from "../banners/banner.jpg";
-import bannerMobile from "../banners/banner2.jpg";
+import bannerDesktop from "../banners/banner.webp";
+import bannerMobile from "../banners/banner2.webp";
 import CtaButton from "../components/ctaButton.jsx";
 
 import { TypeAnimation } from "react-type-animation";
