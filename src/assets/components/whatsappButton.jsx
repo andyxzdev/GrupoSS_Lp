@@ -1,7 +1,7 @@
 import WhatsappIcon from "../logo/wpp.svg";
 
 export default function WhatsAppButton() {
-  const phoneNumber = "5524993215864";
+  const phoneNumber = "5511999759203";
 
   // aqui fica a msg personalizada que vai aparecer no chat do whatsapp, pode ser alterada conforme necessidade
   const message =
