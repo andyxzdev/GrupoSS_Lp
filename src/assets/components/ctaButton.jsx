@@ -5,7 +5,7 @@ import WppIcon from "../logo/wpp.svg";
 const CtaButton = ({ Text = "" }) => {
   const mensagem =
     "Olá, estive pelo site e gostaria de falar com um especialista.";
-  const numero = "5524993215864";
+  const numero = "551199975-9203";
 
   const linkWhatsApp = `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
 
