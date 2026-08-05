@@ -32,7 +32,7 @@ const ComoFunciona = () => {
         <motion.h1
           initial={{ opacity: 0, y: -40 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 1, duration: 0.6 }}
+          transition={{ delay: 0.6, duration: 0.6 }}
           className="text-5xl md:text-6xl font-bold text-center mb-12"
         >
           Como funciona:

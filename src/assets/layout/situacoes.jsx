@@ -14,7 +14,7 @@ const situacoes = () => {
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.2, duration: 0.6 }}
-        className="text-4xl md:text-5xl font-bold text-center mb-8"
+        className="text-5xl md:text-5xl font-bold text-center mb-8"
       >
         Você está passando por alguma destas situações?
       </motion.h1>

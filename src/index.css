@@ -15,7 +15,6 @@
 
   body {
     margin: 0;
-    background: #f8f4eb;
     color: #0f172a;
   }
 
@@ -33,11 +32,6 @@
   h3,
   a {
     font-family: "Cormorant Garamond", Georgia, serif;
-  }
-
-  h4 {
-    color: #f57c00;
-    font-weight: 600;
   }
   p {
     color: #000000;

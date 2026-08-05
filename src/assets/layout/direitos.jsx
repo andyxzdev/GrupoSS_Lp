@@ -19,13 +19,13 @@ const direitos = () => {
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 1, duration: 0.6 }}
+          transition={{ delay: 0.5, duration: 0.6 }}
           className="md:w-[50%]"
         >
-          <h2 className="text-4xl md:text-5xl font-bold">
+          <h1 className="text-4xl md:text-5xl font-bold leading-tight">
             Nem todo trabalhador sabe quando seus direitos estão sendo
             desrespeitados
-          </h2>
+          </h1>
           <p className="mt-5 text-xl md:text-lg">
             Muitos trabalhadores deixam de buscar orientação porque acreditam
             que "não têm direito" ou porque têm receio de entrar com uma ação.
