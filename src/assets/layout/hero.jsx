@@ -19,19 +19,16 @@ const Hero = () => {
 
       <div className="relative mx-auto flex min-h-[60vh] md:min-h-[90vh] max-w-7xl items-center text-center md:text-left px-4 py-16 sm:px-6 lg:px-8">
         <div className="max-w-2xl mt-55 md:mt-0">
-          <h1 className="max-w-xl leading-tight text-4xl font-semibold sm:text-5xl lg:text-5xl">
-            <TypeAnimation
-              sequence={[
-                "Seu empregador pode estar deixando de pagar direitos que são seus por lei.",
-              ]}
-              speed={50}
-            />
+          <h1 className="max-w-xl leading-tight text-4xl font-light sm:text-5xl lg:text-5xl">
+            Seu empregador pode estar deixando de pagar{" "}
+            <span className="font-bold">direitos que são seus por lei.</span>
           </h1>
 
           <p className="mt-5 max-w-xl text-white/82 sm:text-lg">
-            Descubra se você tem valores a receber.
+            Descubra se você tem{" "}
+            <span className="font-bold">valores a receber</span>.
           </p>
-          <CtaButton Text="quero ver meus direitos agora" />
+          <CtaButton Text="Quero ver meus direitos agora" />
         </div>
       </div>
     </section>

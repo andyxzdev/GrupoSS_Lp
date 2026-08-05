@@ -14,7 +14,7 @@ const CtaButton = ({ Text = "" }) => {
       href={linkWhatsApp}
       target="_blank"
       rel="noopener noreferrer"
-      className="bg-[#22A900] hover:bg-[#1e8c00] text-white font-bold py-2 px-4 rounded-full mt-10 cursor-pointer inline-flex items-center"
+      className="bg-[#22A900] hover:bg-[#1e8c00] text-white font-semibold py-2 px-4 rounded-full mt-10 cursor-pointer inline-flex items-center"
     >
       <img src={WppIcon} alt="WhatsApp Icon" className="w-7 h-7 mr-2" />
 
