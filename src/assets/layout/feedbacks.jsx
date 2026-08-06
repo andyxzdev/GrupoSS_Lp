@@ -117,14 +117,14 @@ const Feedbacks = () => {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 0.8, delay: 0.25, ease: "easeOut" }}
-        className="text-center text-black text-2xl md:text-xl xl:text-2xl my-23"
+        className="text-center text-black text-2xl md:text-xl xl:text-2xl mt-10"
       >
         Atendimento humanizado, transparência
         <br />e resultados que geram recomendações espontâneas.
       </motion.p>
 
       {/* Janela do carrossel */}
-      <div className="mt-13 overflow-hidden">
+      <div className="mt-20 overflow-hidden">
         <motion.div animate={controls} className="flex w-max">
           {/* Primeira sequência */}
           <div ref={firstGroupRef} className="flex gap-30 pr-30">
